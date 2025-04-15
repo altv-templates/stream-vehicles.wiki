@@ -1,26 +1,29 @@
-## .awc
-'.awc' files in 'vehicle/stream/audio/sfx'
--> ? [meta mentioned as the folder]
+### .awc files
+- found in: ``vehicle/stream/audio/sfx``
+- contains: ? 
+- resource.toml: as folder (eg. "sfx")
 
 
-## .dat
+## ``.datXXX`` format files
 
-### .dat10
+### ``_awp.dat10`` files
 
-'_awp.dat10' files in 'vehicle/stream/audio'
--> ? [meta mentioned grouped as the three audio file types (see below)]
+- found in: in 'vehicle/stream/audio'
+- contains: ?
+- resource.toml: grouped as the three audio file types (see below)
 
-### .dat54
+### ``_sounds.dat54`` files
 
-'_sounds.dat54' files in 'vehicle/stream/audio'
--> ? [meta mentioned grouped as the three audio file types (see below)]
+- found in: ``vehicle/stream/audio``
+- contains: ?
+- resource.toml: grouped as the three audio file types (see below)
 
-### .dat151
+### ``_game.dat151`` files
 
-'_game.dat151' files in 'vehicle/stream/audio'
--> ? [meta mentioned grouped as the three audio file types(see below)]
+- found in: ``vehicle/stream/audio``
+- contains: ? 
+- resource.toml: grouped as the three audio file types(see below)
 
-### More
+### Difference of ``.datXXX``, ``.datXXX.rel`` & ``.datXXX.nametable``
 
-difference of'.datxx', '.datxx.rel' & '.datxx.nametable'
--> ? 
+- unknown 
