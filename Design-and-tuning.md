@@ -1,8 +1,16 @@
-'.yft' files in 'vehicle/stream/assets/assets'
--> vehicles object base data
+### ``.yft`` files
 
-'.ytd' files in 'vehicle/stream/assets/assets'
--> texture base data
+- found in: ``vehicle/stream/assets/assets``
+- contains: vehicles object base data
 
-'.yft' files in 'vehicle/stream/assets/mods'
--> extended tuning stuff for this vehicle (liveries, spoilers, ...)
+
+### ``.ytd`` files 
+
+- found in: ``vehicle/stream/assets/assets``
+- contains: texture base data
+
+
+### ``.yft`` files
+
+- found in: ``vehicle/stream/assets/mods``
+- contains: extended tuning settings (liveries, spoilers, ...)
